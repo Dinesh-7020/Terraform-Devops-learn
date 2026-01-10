@@ -1,10 +1,10 @@
 variable "ec2_instance_type" {
-  default = "t2.micro"
+  default = "t2.medium"
   type    = string
 }
 
 variable "ec2_block_device_size" {
-  default = 10
+  default = 30
   type    = number
 }
 
