@@ -12,3 +12,9 @@ terraform.tfvars
 # Crash logs
 crash.log
 "@ | Out-File .gitignore -Encoding utf8
+
+# My Pub key
+
+my-terraform-key.pub
+my-terraform-key
+
